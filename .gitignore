@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Video datasets and generated videos
+data/videos/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model weights
+*.pt
+*.onnx
+*.pth
+
+# IDE
+.vscode/
+
+# Logs and temporary files
+*.log
+.pytest_cache/

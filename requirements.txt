@@ -1,0 +1,34 @@
+
+# Computer Vision
+opencv-python
+ultralytics
+pillow
+numpy
+
+# Frontend
+streamlit
+
+# Configuration
+python-dotenv
+
+# Backend (next phase)
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Testing
+pytest
+httpx
+
+opencv-python
+ultralytics
+numpy
+pandas
+pillow
+streamlit
+python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart
+pytest
+httpx
